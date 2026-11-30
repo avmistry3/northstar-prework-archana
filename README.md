@@ -10,7 +10,7 @@ A small Python script that summarizes fictional  sales data.
 The script defines a dictionary of fictional sales values for five
 regions, then prints the total,average across all regions and write a summary report to a text file
 
-An excel workbook that ana;yse the same dataset using formulas, with an IF-based classification, sorted and filtered
+An excel workbook that analyse the same dataset using formulas, with an IF-based classification, sorted and filtered
 
 A public GitHub repository contaning both with a README and AI Use Note 
 ## AI Use Note 

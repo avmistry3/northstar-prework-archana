@@ -39,6 +39,6 @@ with open("region_summary_report.txt", "w") as f:
     f.write("______________________________________________\n")
     for name ,sales in weekly_sales.items():
          if sales >= average:
-           f.write( f"{name: <12} {sales :>12,} {"is_above_average"}\n")
+           f.write( f"{name: <12} {sales :>12,} {"Above average"}\n")
          else:
-           f.write( f"{name: <12} {sales :>12,} {"is_below average"}\n")
+           f.write( f"{name: <12} {sales :>12,} {"Below average"}\n")

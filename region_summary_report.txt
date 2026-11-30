@@ -1,0 +1,11 @@
+
+
+    Regional Sales Report
+_____________________________________________
+Name                sales Classification    
+______________________________________________
+North              14,200 is_above_average
+South               9,100 is_below average
+East               16,700 is_above_average
+West               10,800 is_below average
+Central            12,400 is_below average
